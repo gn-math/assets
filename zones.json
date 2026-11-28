@@ -8070,5 +8070,17 @@
       "emulator", 
       "nds"
     ]
+  },
+  {
+    "id": 885,
+    "name": "Pokemon White",
+    "cover": "{COVER_URL}/885.png",
+    "url": "{HTML_URL}/885.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
   }
 ]
