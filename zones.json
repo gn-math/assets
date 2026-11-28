@@ -8047,5 +8047,16 @@
     "special": [
       "port"
     ]
+  },
+  {
+    "id": 883,
+    "name": "10 Bullets",
+    "cover": "{COVER_URL}/883.png",
+    "url": "{HTML_URL}/883.html",
+    "author": "Michel Gerard",
+    "authorLink": "https://www.kongregate.com/en/games/sushistory/10-bullets",
+    "special": [
+      "flash"
+    ]
   }
 ]
