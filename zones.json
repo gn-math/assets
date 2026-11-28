@@ -8058,5 +8058,17 @@
     "special": [
       "flash"
     ]
+  },
+  {
+    "id": 884,
+    "name": "Pokemon Black",
+    "cover": "{COVER_URL}/884.png",
+    "url": "{HTML_URL}/884.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
   }
 ]
