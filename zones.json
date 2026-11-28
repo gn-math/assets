@@ -8082,27 +8082,5 @@
       "emulator", 
       "nds"
     ]
-  },
-  {
-    "id": 886,
-    "name": "Mario B3313",
-    "cover": "{COVER_URL}/886.png",
-    "url": "{HTML_URL}/886.html",
-    "author": "B3313 Team",
-    "authorLink": "https://b3313.fandom.com/wiki/B3313",
-    "special": [
-      "emulator", 
-      "n64"
-    ],
-  {
-    "id": 887,
-    "name": "Pokemon Crystal",
-    "cover": "{COVER_URL}/887.png",
-    "url": "{HTML_URL}/887.html",
-    "author": "Nintendo",
-    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Crystal_Version",
-    "special": [
-      "emulator", 
-      "gb"
-    ]
   }
+]
