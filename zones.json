@@ -8154,5 +8154,17 @@
       "emulator", 
       "nds"
     ]
+  },
+  {
+    "id": 892,
+    "name": "F-Zero X",
+    "cover": "{COVER_URL}/892.png",
+    "url": "{HTML_URL}/892.html",
+    "author": "Nintendo",
+    "authorLink": "https://en.wikipedia.org/wiki/F-Zero_X",
+    "special": [
+      "emulator", 
+      "n64"
+    ]
   }
 ]
