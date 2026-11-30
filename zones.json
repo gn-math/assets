@@ -8106,5 +8106,53 @@
       "emulator", 
       "gb"
     ]
+  },
+  {
+    "id": 888,
+    "name": "Super Smash Bros Remix",
+    "cover": "{COVER_URL}/888.png",
+    "url": "{HTML_URL}/888.html",
+    "author": "Smash Remix Development Team",
+    "authorLink": "https://www.ssbwiki.com/Smash_Remix",
+    "special": [
+      "emulator", 
+      "n64"
+    ]
+  },
+  {
+    "id": 889,
+    "name": "Pokemon Black 2",
+    "cover": "{COVER_URL}/889.png",
+    "url": "{HTML_URL}/889.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions_2",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
+  },
+  {
+    "id": 890,
+    "name": "Pokemon White 2",
+    "cover": "{COVER_URL}/890.png",
+    "url": "{HTML_URL}/890.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions_2",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
+  },
+  {
+    "id": 891,
+    "name": "Pokemon Platinum",
+    "cover": "{COVER_URL}/891.png",
+    "url": "{HTML_URL}/891.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Platinum_Version",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
   }
 ]
