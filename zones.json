@@ -8238,5 +8238,17 @@
       "emulator", 
       "snes"
     ]
+  },
+  {
+    "id": 899,
+    "name": "Ape Escape",
+    "cover": "{COVER_URL}/899.png",
+    "url": "{HTML_URL}/899.html",
+    "author": "Japan Studio",
+    "authorLink": "https://en.wikipedia.org/wiki/Ape_Escape",
+    "special": [
+      "emulator", 
+      "PS1"
+    ]
   }
 ]
