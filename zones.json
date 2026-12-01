@@ -8179,9 +8179,8 @@
       "nes"
     ]
   },
-  ,
   {
-    "id": 893,
+    "id": 894,
     "name": "Mario Kart DS CTGP Nitro",
     "cover": "{COVER_URL}/894.png",
     "url": "{HTML_URL}/894.html",
@@ -8190,6 +8189,18 @@
     "special": [
       "emulator", 
       "nds"
+    ]
+  },
+  {
+    "id": 895,
+    "name": "Pokemon Crystal Clear",
+    "cover": "{COVER_URL}/895.png",
+    "url": "{HTML_URL}/895.html",
+    "author": "ShockSlayer",
+    "authorLink": "https://shockslayer.com",
+    "special": [
+      "emulator", 
+      "gb"
     ]
   }
 ]
