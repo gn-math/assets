@@ -8298,5 +8298,17 @@
       "emulator", 
       "gba"
     ]
+  },
+  {
+    "id": 904,
+    "name": "Sonic Classics",
+    "cover": "{COVER_URL}/904.png",
+    "url": "{HTML_URL}/904.html",
+    "author": "Sega",
+    "authorLink": "https://sonic.fandom.com/wiki/Sonic_Compilation",
+    "special": [
+      "emulator", 
+      "genesis"
+    ]
   }
 ]
