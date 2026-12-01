@@ -8310,5 +8310,17 @@
       "emulator", 
       "genesis"
     ]
+  },
+  {
+    "id": 905,
+    "name": "Sonic Megamix",
+    "cover": "{COVER_URL}/905.png",
+    "url": "{HTML_URL}/905.html",
+    "author": "Team Megamix",
+    "authorLink": "https://www.headcannon.com/TeamMegamix/index.php?p=mm_home",
+    "special": [
+      "emulator", 
+      "genesis"
+    ]
   }
 ]
