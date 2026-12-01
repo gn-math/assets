@@ -8203,7 +8203,6 @@
       "gb"
     ]
   },
-  
   {
     "id": 896,
     "name": "Pokemon Prism",
@@ -8214,6 +8213,30 @@
     "special": [
       "emulator", 
       "gb"
+    ]
+  },
+  {
+    "id": 897,
+    "name": "Pokemon Unbound",
+    "cover": "{COVER_URL}/897.png",
+    "url": "{HTML_URL}/897.html",
+    "author": "Skeli",
+    "authorLink": "https://www.pokecommunity.com/threads/pok%C3%A9mon-unbound-completed.382178/",
+    "special": [
+      "emulator", 
+      "gb"
+    ]
+  },
+  {
+    "id": 898,
+    "name": "Earthbound",
+    "cover": "{COVER_URL}/898.png",
+    "url": "{HTML_URL}/898.html",
+    "author": "HAL Laboratory",
+    "authorLink": "https://wikibound.info/wiki/WikiBound",
+    "special": [
+      "emulator", 
+      "snes"
     ]
   }
 ]
