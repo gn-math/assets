@@ -8257,10 +8257,22 @@
     "cover": "{COVER_URL}/900.png",
     "url": "{HTML_URL}/900.html",
     "author": "Midway",
-    "authorLink": "http://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)#Tournament_Edition",
+    "authorLink": "https://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)#Tournament_Edition",
     "special": [
       "emulator", 
       "Arcade"
     ]
   },
+  {
+    "id": 901,
+    "name": "Ultimate Mortal Kombat 3",
+    "cover": "{COVER_URL}/901.png",
+    "url": "{HTML_URL}/901.html",
+    "author": "Midway",
+    "authorLink": "https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3",
+    "special": [
+      "emulator", 
+      "Arcade"
+    ]
+  }
 ]
