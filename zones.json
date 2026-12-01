@@ -8202,5 +8202,18 @@
       "emulator", 
       "gb"
     ]
+  },
+  
+  {
+    "id": 896,
+    "name": "Pokemon Prism",
+    "cover": "{COVER_URL}/896.png",
+    "url": "{HTML_URL}/896.html",
+    "author": "Rainbow Devs",
+    "authorLink": "https://rainbowdevs.com/title/prism/",
+    "special": [
+      "emulator", 
+      "gb"
+    ]
   }
 ]
