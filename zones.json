@@ -8179,4 +8179,17 @@
       "nes"
     ]
   },
+  ,
+  {
+    "id": 893,
+    "name": "Mario Kart DS CTGP Nitro",
+    "cover": "{COVER_URL}/894.png",
+    "url": "{HTML_URL}/894.html",
+    "author": "Nintendo/CTGP Nitro Team",
+    "authorLink": "https://wiki.dshack.org/wiki/CTGP%20Nitro",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
+  }
 ]
