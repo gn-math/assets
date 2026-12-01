@@ -8250,5 +8250,17 @@
       "emulator", 
       "PS1"
     ]
-  }
+  },
+  {
+    "id": 900,
+    "name": "NBA Jam Tournament Edition",
+    "cover": "{COVER_URL}/900.png",
+    "url": "{HTML_URL}/900.html",
+    "author": "Midway",
+    "authorLink": "http://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)#Tournament_Edition",
+    "special": [
+      "emulator", 
+      "Arcade"
+    ]
+  },
 ]
