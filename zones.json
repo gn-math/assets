@@ -8275,7 +8275,6 @@
       "Arcade"
     ]
   },
-  
   {
     "id": 902,
     "name": "Marvel vs Capcom Clash of Super Heroes",
@@ -8288,4 +8287,16 @@
       "Arcade"
     ]
   },
+  {
+    "id": 903,
+    "name": "Pokemon Radical Red",
+    "cover": "{COVER_URL}/903.png",
+    "url": "{HTML_URL}/903.html",
+    "author": "Soupercell, koala4",
+    "authorLink": "https://pokemon-fan-game.fandom.com/wiki/Pok%C3%A9mon_Radical_Red",
+    "special": [
+      "emulator", 
+      "gba"
+    ]
+  }
 ]
