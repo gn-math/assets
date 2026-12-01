@@ -8166,5 +8166,17 @@
       "emulator", 
       "n64"
     ]
-  }
+  },
+  {
+    "id": 893,
+    "name": "115 in 1",
+    "cover": "{COVER_URL}/893.png",
+    "url": "{HTML_URL}/893.html",
+    "author": "Super Vision",
+    "authorLink": "https://bootleggames.fandom.com/wiki/Supervision_115-in-1",
+    "special": [
+      "emulator", 
+      "nes"
+    ]
+  },
 ]
