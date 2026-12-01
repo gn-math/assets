@@ -8274,5 +8274,18 @@
       "emulator", 
       "Arcade"
     ]
-  }
+  },
+  
+  {
+    "id": 902,
+    "name": "Marvel vs Capcom Clash of Super Heroes",
+    "cover": "{COVER_URL}/902.png",
+    "url": "{HTML_URL}/902.html",
+    "author": "Capcom",
+    "authorLink": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom:_Clash_of_Super_Heroes",
+    "special": [
+      "emulator", 
+      "Arcade"
+    ]
+  },
 ]
