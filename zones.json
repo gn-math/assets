@@ -8322,5 +8322,29 @@
       "emulator", 
       "genesis"
     ]
+  },
+  {
+    "id": 906,
+    "name": "Pokemon Emerald Quest",
+    "cover": "{COVER_URL}/906.png",
+    "url": "{HTML_URL}/906.html",
+    "author": "Nintendo",
+    "authorLink": "https://nintendo.com",
+    "special": [
+      "emulator", 
+      "gba"
+    ]
+  },
+  {
+    "id": 907,
+    "name": "Pokemon Gaia",
+    "cover": "{COVER_URL}/907.png",
+    "url": "{HTML_URL}/907.html",
+    "author": "Nintendo",
+    "authorLink": "https://nintendo.com",
+    "special": [
+      "emulator", 
+      "gba"
+    ]
   }
 ]
