@@ -8357,5 +8357,17 @@
     "special": [
       "port"
     ]
+  },
+  {
+    "id": 909,
+    "name": "Street Fighter 3 - 3rd Strike",
+    "cover": "{COVER_URL}/909.png",
+    "url": "{HTML_URL}/909.html",
+    "author": "Capcom",
+    "authorLink": "https://store.steampowered.com/app/586200/Street_Fighter_30th_Anniversary_Collection/",
+    "special": [
+      "emulator",
+      "arcade"
+    ]
   }
 ]
