@@ -7887,7 +7887,7 @@
     "id": 868,
     "name": "Geometry Dash",
     "cover": "{COVER_URL}/868.png",
-    "url": "{HTML_URL}/868-F3.html",
+    "url": "{HTML_URL}/868-F5.html",
     "author": "RobTop Games",
     "authorLink": "https://store.steampowered.com/app/322170/Geometry_Dash/",
     "special": [
@@ -8345,6 +8345,17 @@
     "special": [
       "emulator", 
       "gba"
+    ]
+  },
+  {
+    "id": 908,
+    "name": "Rocket League",
+    "cover": "{COVER_URL}/908.png",
+    "url": "{HTML_URL}/908.html",
+    "author": "Psyonix",
+    "authorLink": "https://www.rocketleague.com/",
+    "special": [
+      "port"
     ]
   }
 ]
