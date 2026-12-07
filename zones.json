@@ -8368,6 +8368,72 @@
     "special": [
       "emulator",
       "arcade"
+    ],
+  {
+    "id": 910,
+    "name": "Famidash B-Sides",
+    "cover": "{COVER_URL}/910.png",
+    "url": "{HTML_URL}/910.html",
+    "author": "TFDSoft",
+    "authorLink": "https://github.com/tfdsoft/famidash",
+    "special": [
+      "emulator",
+      "nes"
+    ],
+  {
+    "id": 911,
+    "name": "Famidash C-Sides",
+    "cover": "{COVER_URL}/911.png",
+    "url": "{HTML_URL}/911.html",
+    "author": "TFDSoft",
+    "authorLink": "https://github.com/tfdsoft/famidash",
+    "special": [
+      "emulator",
+      "nes"
+    ],
+  {
+    "id": 912,
+    "name": "Super Mario All Stars NES",
+    "cover": "{COVER_URL}/912.png",
+    "url": "{HTML_URL}/912.html",
+    "author": "infidelity",
+    "authorLink": "https://www.romhacking.net/hacks/2422/",
+    "special": [
+      "emulator",
+      "nes"
+    ],
+  {
+    "id": 913,
+    "name": "Super Mario Bros 3mix",
+    "cover": "{COVER_URL}/913.png",
+    "url": "{HTML_URL}/913.html",
+    "author": "Southbird",
+    "authorLink": "https://www.romhacking.net/hacks/2068/",
+    "special": [
+      "emulator",
+      "nes"
+    ],
+  {
+    "id": 914,
+    "name": "Metroid",
+    "cover": "{COVER_URL}/914.png",
+    "url": "{HTML_URL}/914.html",
+    "author": "Nintendo",
+    "authorLink": "https://www.nintendo.com/en-gb/Games/NES/Metroid--275726.html",
+    "special": [
+      "emulator",
+      "nes"
+    ],
+  {
+    "id": 915,
+    "name": "Famidash D-Sides",
+    "cover": "{COVER_URL}/915.png",
+    "url": "{HTML_URL}/911.html",
+    "author": "TFDSoft",
+    "authorLink": "https://github.com/tfdsoft/famidash",
+    "special": [
+      "emulator",
+      "nes"
     ]
   }
 ]
