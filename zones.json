@@ -8369,6 +8369,7 @@
       "emulator",
       "arcade"
     ],
+  },
   {
     "id": 910,
     "name": "Famidash B-Sides",
@@ -8380,6 +8381,7 @@
       "emulator",
       "nes"
     ],
+  },
   {
     "id": 911,
     "name": "Famidash C-Sides",
@@ -8391,6 +8393,7 @@
       "emulator",
       "nes"
     ],
+  },
   {
     "id": 912,
     "name": "Super Mario All Stars NES",
@@ -8402,6 +8405,7 @@
       "emulator",
       "nes"
     ],
+  },
   {
     "id": 913,
     "name": "Super Mario Bros 3mix",
@@ -8413,6 +8417,7 @@
       "emulator",
       "nes"
     ],
+  },
   {
     "id": 914,
     "name": "Metroid",
@@ -8424,6 +8429,7 @@
       "emulator",
       "nes"
     ],
+  },
   {
     "id": 915,
     "name": "Famidash D-Sides",
