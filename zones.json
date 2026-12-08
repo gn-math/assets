@@ -8560,11 +8560,11 @@
     "name": "Super Mario World 100 Rooms of Enemies",
     "cover": "{COVER_URL}/926.png",
     "url": "{HTML_URL}/926.html",
-    "author": "jmtb02",
-    "authorLink": "https://armorgames.com/play/5917/exit-path",
+    "author": "Daizo Dee Von",
+    "authorLink": "https://sneslab.net/wiki/100_Rooms_of_Enemies",
     "special": [
       "emulator",
-      "flash"
+      "snes"
     ]
   }
 ]
