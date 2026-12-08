@@ -8325,11 +8325,11 @@
   },
   {
     "id": 906,
-    "name": "Pokemon Emerald Quest",
+    "name": "Pokemon Emerald Crest",
     "cover": "{COVER_URL}/906.png",
     "url": "{HTML_URL}/906.html",
-    "author": "Nintendo",
-    "authorLink": "https://nintendo.com",
+    "author": "ThatSimpleDev",
+    "authorLink": "https://romhackstudios.github.io/",
     "special": [
       "emulator", 
       "gba"
@@ -8340,8 +8340,8 @@
     "name": "Pokemon Gaia",
     "cover": "{COVER_URL}/907.png",
     "url": "{HTML_URL}/907.html",
-    "author": "Nintendo",
-    "authorLink": "https://nintendo.com",
+    "author": "Spherical Ice",
+    "authorLink": "https://pokemongaia.com/",
     "special": [
       "emulator", 
       "gba"
