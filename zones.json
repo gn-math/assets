@@ -8435,5 +8435,52 @@
       "emulator",
       "nes"
     ]
-  }
+  },
+  {
+    "id": 916,
+    "name": "Sonic 3 Complete",
+    "cover": "{COVER_URL}/916.png",
+    "url": "{HTML_URL}/916.html",
+    "author": "Sega",
+    "authorLink": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3",
+    "special": [
+      "emulator",
+      "Genesis"
+    ]
+  },
+  {
+    "id": 917,
+    "name": "Super Mario World",
+    "cover": "{COVER_URL}/917.png",
+    "url": "{HTML_URL}/917.html",
+    "author": "Nintendo",
+    "authorLink": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Super-Mario-World-752133.html",
+    "special": [
+      "emulator",
+      "snes"
+    ]
+  },
+  {
+    "id": 918,
+    "name": "Iron Snout",
+    "cover": "{COVER_URL}/918.png",
+    "url": "{HTML_URL}/918.html",
+    "author": "SnoutUp",
+    "authorLink": "https://snoutup.com/",
+    "special": [
+      "HTML"
+    ]
+  },
+  {
+    "id": 919,
+    "name": "Pokemon Emerald Crest",
+    "cover": "{COVER_URL}/919.png",
+    "url": "{HTML_URL}/919.html",
+    "author": "Aaghat",
+    "authorLink": "https://romhackstudios.github.io/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
 ]
