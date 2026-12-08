@@ -8482,5 +8482,77 @@
       "emulator",
       "gba"
     ]
+  },
+  {
+    "id": 920,
+    "name": "Castlevania Circle of the Moon",
+    "cover": "{COVER_URL}/920.png",
+    "url": "{HTML_URL}/920.html",
+    "author": "Konami",
+    "authorLink": "https://www.nintendo.com/us/store/products/castlevania-advance-collection-switch/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+  {
+    "id": 921,
+    "name": "Castlevania Aria of Sorrow",
+    "cover": "{COVER_URL}/921.png",
+    "url": "{HTML_URL}/921.html",
+    "author": "Konami",
+    "authorLink": "https://www.nintendo.com/us/store/products/castlevania-advance-collection-switch/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+  {
+    "id": 922,
+    "name": "Castlevania Harmony of Dissonance",
+    "cover": "{COVER_URL}/922.png",
+    "url": "{HTML_URL}/922.html",
+    "author": "Konami",
+    "authorLink": "https://www.nintendo.com/us/store/products/castlevania-advance-collection-switch/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+  {
+    "id": 923,
+    "name": "Castlevania Dawn of Sorrow",
+    "cover": "{COVER_URL}/923.png",
+    "url": "{HTML_URL}/923.html",
+    "author": "Konami",
+    "authorLink": "https://www.gamestop.com/video-games/nds/products/castlevania-dawn-of-sorrow---nintendo-ds/10037570.html",
+    "special": [
+      "emulator",
+      "nds"
+    ]
+  },
+  {
+    "id": 924,
+    "name": "Scribblenauts",
+    "cover": "{COVER_URL}/924.png",
+    "url": "{HTML_URL}/924.html",
+    "author": "5th Cell",
+    "authorLink": "https://www.gamestop.com/video-games/nds/products/super-scribblenauts---nintendo-ds/920483.html",
+    "special": [
+      "emulator",
+      "nds"
+    ]
+  },
+  {
+    "id": 925,
+    "name": "Exit Path",
+    "cover": "{COVER_URL}/925.png",
+    "url": "{HTML_URL}/925.html",
+    "author": "jmtb02",
+    "authorLink": "https://armorgames.com/play/5917/exit-path",
+    "special": [
+      "emulator",
+      "flash"
+    ]
   }
 ]
