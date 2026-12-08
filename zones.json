@@ -8554,5 +8554,17 @@
       "emulator",
       "flash"
     ]
+  },
+  {
+    "id": 926,
+    "name": "Super Mario World 100 Rooms of Enemies",
+    "cover": "{COVER_URL}/926.png",
+    "url": "{HTML_URL}/926.html",
+    "author": "jmtb02",
+    "authorLink": "https://armorgames.com/play/5917/exit-path",
+    "special": [
+      "emulator",
+      "flash"
+    ]
   }
 ]
