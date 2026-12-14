@@ -2667,7 +2667,7 @@
     "id": 314,
     "name": "Super Mario 63",
     "cover": "{COVER_URL}/314.png",
-    "url": "{HTML_URL}/314-fix2.html",
+    "url": "{HTML_URL}/314-fix3.html",
     "author": "Runouw",
     "authorLink": "https://runouw.com/games/"
   },
@@ -6102,7 +6102,7 @@
     "id": 696,
     "name": "Pokemon HeartGold",
     "cover": "{COVER_URL}/696.png",
-    "url": "{HTML_URL}/696-fix3.html",
+    "url": "{HTML_URL}/696-fix4.html",
     "author": "Nintendo",
     "authorLink": "https://www.nintendo.com/",
     "special": [
@@ -6459,7 +6459,7 @@
     "id": 732,
     "name": "64 in 1 NES",
     "cover": "{COVER_URL}/732.png",
-    "url": "{HTML_URL}/732-fix.html",
+    "url": "{HTML_URL}/732-fix2.html",
     "author": "idk",
     "authorLink": "https://www.doperoms.org/roms/nintendo_nes/64-in-1%2520%255Bp1%255D.zip.html/630301/64-in-1%20[p1].zip.html",
     "special": [
@@ -7887,7 +7887,7 @@
     "id": 868,
     "name": "Geometry Dash",
     "cover": "{COVER_URL}/868.png",
-    "url": "{HTML_URL}/868-F3.html",
+    "url": "{HTML_URL}/868-F6.html",
     "author": "RobTop Games",
     "authorLink": "https://store.steampowered.com/app/322170/Geometry_Dash/",
     "special": [
@@ -8046,6 +8046,531 @@
     "authorLink": "https://store.steampowered.com/app/376870/Minecraft_Story_Mode_A_Telltale_Games_Series/",
     "special": [
       "port"
+    ]
+  },
+  {
+    "id": 883,
+    "name": "10 Bullets",
+    "cover": "{COVER_URL}/883.png",
+    "url": "{HTML_URL}/883.html",
+    "author": "Michel Gerard",
+    "authorLink": "https://www.kongregate.com/en/games/sushistory/10-bullets",
+    "special": [
+      "flash"
+    ]
+  },
+  {
+    "id": 884,
+    "name": "Pokemon Black",
+    "cover": "{COVER_URL}/884.png",
+    "url": "{HTML_URL}/884.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
+  },
+  {
+    "id": 885,
+    "name": "Pokemon White",
+    "cover": "{COVER_URL}/885.png",
+    "url": "{HTML_URL}/885.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
+  },
+  {
+    "id": 886,
+    "name": "Mario B3313",
+    "cover": "{COVER_URL}/886.png",
+    "url": "{HTML_URL}/886.html",
+    "author": "B3313 Team",
+    "authorLink": "https://b3313.fandom.com/wiki/Unabandoned_A2_Anniversary_Edition",
+    "special": [
+      "emulator", 
+      "n64"
+    ]
+  },
+  {
+    "id": 887,
+    "name": "Pokemon Crystal",
+    "cover": "{COVER_URL}/887.png",
+    "url": "{HTML_URL}/887.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Crystal_Version",
+    "special": [
+      "emulator", 
+      "gb"
+    ]
+  },
+  {
+    "id": 888,
+    "name": "Super Smash Bros Remix",
+    "cover": "{COVER_URL}/888.png",
+    "url": "{HTML_URL}/888.html",
+    "author": "Smash Remix Development Team",
+    "authorLink": "https://www.ssbwiki.com/Smash_Remix",
+    "special": [
+      "emulator", 
+      "n64"
+    ]
+  },
+  {
+    "id": 889,
+    "name": "Pokemon Black 2",
+    "cover": "{COVER_URL}/889.png",
+    "url": "{HTML_URL}/889.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions_2",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
+  },
+  {
+    "id": 890,
+    "name": "Pokemon White 2",
+    "cover": "{COVER_URL}/890.png",
+    "url": "{HTML_URL}/890.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions_2",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
+  },
+  {
+    "id": 891,
+    "name": "Pokemon Platinum",
+    "cover": "{COVER_URL}/891.png",
+    "url": "{HTML_URL}/891.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Platinum_Version",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
+  },
+  {
+    "id": 892,
+    "name": "F-Zero X",
+    "cover": "{COVER_URL}/892.png",
+    "url": "{HTML_URL}/892.html",
+    "author": "Nintendo",
+    "authorLink": "https://en.wikipedia.org/wiki/F-Zero_X",
+    "special": [
+      "emulator", 
+      "n64"
+    ]
+  },
+  {
+    "id": 893,
+    "name": "115 in 1",
+    "cover": "{COVER_URL}/893.png",
+    "url": "{HTML_URL}/893.html",
+    "author": "Super Vision",
+    "authorLink": "https://bootleggames.fandom.com/wiki/Supervision_115-in-1",
+    "special": [
+      "emulator", 
+      "nes"
+    ]
+  },
+  {
+    "id": 894,
+    "name": "Mario Kart DS CTGP Nitro",
+    "cover": "{COVER_URL}/894.png",
+    "url": "{HTML_URL}/894.html",
+    "author": "Nintendo/CTGP Nitro Team",
+    "authorLink": "https://wiki.dshack.org/wiki/CTGP%20Nitro",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
+  },
+  {
+    "id": 895,
+    "name": "Pokemon Crystal Clear",
+    "cover": "{COVER_URL}/895.png",
+    "url": "{HTML_URL}/895.html",
+    "author": "ShockSlayer",
+    "authorLink": "https://shockslayer.com",
+    "special": [
+      "emulator", 
+      "gb"
+    ]
+  },
+  {
+    "id": 896,
+    "name": "Pokemon Prism",
+    "cover": "{COVER_URL}/896.png",
+    "url": "{HTML_URL}/896.html",
+    "author": "Rainbow Devs",
+    "authorLink": "https://rainbowdevs.com/title/prism/",
+    "special": [
+      "emulator", 
+      "gb"
+    ]
+  },
+  {
+    "id": 897,
+    "name": "Pokemon Unbound",
+    "cover": "{COVER_URL}/897.png",
+    "url": "{HTML_URL}/897.html",
+    "author": "Skeli",
+    "authorLink": "https://www.pokecommunity.com/threads/pok%C3%A9mon-unbound-completed.382178/",
+    "special": [
+      "emulator", 
+      "gb"
+    ]
+  },
+  {
+    "id": 898,
+    "name": "Earthbound",
+    "cover": "{COVER_URL}/898.png",
+    "url": "{HTML_URL}/898.html",
+    "author": "HAL Laboratory",
+    "authorLink": "https://wikibound.info/wiki/WikiBound",
+    "special": [
+      "emulator", 
+      "snes"
+    ]
+  },
+  {
+    "id": 899,
+    "name": "Ape Escape",
+    "cover": "{COVER_URL}/899.png",
+    "url": "{HTML_URL}/899.html",
+    "author": "Japan Studio",
+    "authorLink": "https://en.wikipedia.org/wiki/Ape_Escape",
+    "special": [
+      "emulator", 
+      "PS1"
+    ]
+  },
+  {
+    "id": 900,
+    "name": "NBA Jam Tournament Edition",
+    "cover": "{COVER_URL}/900.png",
+    "url": "{HTML_URL}/900.html",
+    "author": "Midway",
+    "authorLink": "https://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)#Tournament_Edition",
+    "special": [
+      "emulator", 
+      "Arcade"
+    ]
+  },
+  {
+    "id": 901,
+    "name": "Ultimate Mortal Kombat 3",
+    "cover": "{COVER_URL}/901.png",
+    "url": "{HTML_URL}/901.html",
+    "author": "Midway",
+    "authorLink": "https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3",
+    "special": [
+      "emulator", 
+      "Arcade"
+    ]
+  },
+  {
+    "id": 902,
+    "name": "Marvel vs Capcom Clash of Super Heroes",
+    "cover": "{COVER_URL}/902.png",
+    "url": "{HTML_URL}/902.html",
+    "author": "Capcom",
+    "authorLink": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom:_Clash_of_Super_Heroes",
+    "special": [
+      "emulator", 
+      "Arcade"
+    ]
+  },
+  {
+    "id": 903,
+    "name": "Pokemon Radical Red",
+    "cover": "{COVER_URL}/903.png",
+    "url": "{HTML_URL}/903.html",
+    "author": "Soupercell, koala4",
+    "authorLink": "https://pokemon-fan-game.fandom.com/wiki/Pok%C3%A9mon_Radical_Red",
+    "special": [
+      "emulator", 
+      "gba"
+    ]
+  },
+  {
+    "id": 904,
+    "name": "Sonic Classics",
+    "cover": "{COVER_URL}/904.png",
+    "url": "{HTML_URL}/904.html",
+    "author": "Sega",
+    "authorLink": "https://sonic.fandom.com/wiki/Sonic_Compilation",
+    "special": [
+      "emulator", 
+      "genesis"
+    ]
+  },
+  {
+    "id": 905,
+    "name": "Sonic Megamix",
+    "cover": "{COVER_URL}/905.png",
+    "url": "{HTML_URL}/905.html",
+    "author": "Team Megamix",
+    "authorLink": "https://www.headcannon.com/TeamMegamix/index.php?p=mm_home",
+    "special": [
+      "emulator", 
+      "genesis"
+    ]
+  },
+  {
+    "id": 906,
+    "name": "Pokemon Emerald Crest",
+    "cover": "{COVER_URL}/906.png",
+    "url": "{HTML_URL}/906.html",
+    "author": "ThatSimpleDev",
+    "authorLink": "https://romhackstudios.github.io/",
+    "special": [
+      "emulator", 
+      "gba"
+    ]
+  },
+  {
+    "id": 907,
+    "name": "Pokemon Gaia",
+    "cover": "{COVER_URL}/907.png",
+    "url": "{HTML_URL}/907.html",
+    "author": "Spherical Ice",
+    "authorLink": "https://pokemongaia.com/",
+    "special": [
+      "emulator", 
+      "gba"
+    ]
+  },
+  {
+    "id": 908,
+    "name": "Rocket League",
+    "cover": "{COVER_URL}/908.png",
+    "url": "{HTML_URL}/908.html",
+    "author": "Psyonix",
+    "authorLink": "https://www.rocketleague.com/",
+    "special": [
+      "port"
+    ]
+  },
+  {
+    "id": 909,
+    "name": "Street Fighter 3 - 3rd Strike",
+    "cover": "{COVER_URL}/909.png",
+    "url": "{HTML_URL}/909.html",
+    "author": "Capcom",
+    "authorLink": "https://store.steampowered.com/app/586200/Street_Fighter_30th_Anniversary_Collection/",
+    "special": [
+      "emulator",
+      "arcade"
+    ]
+  },
+  {
+    "id": 910,
+    "name": "Famidash B-Sides",
+    "cover": "{COVER_URL}/910.png",
+    "url": "{HTML_URL}/910.html",
+    "author": "TFDSoft",
+    "authorLink": "https://github.com/tfdsoft/famidash",
+    "special": [
+      "emulator",
+      "nes"
+    ]
+  },
+  {
+    "id": 911,
+    "name": "Famidash C-Sides",
+    "cover": "{COVER_URL}/911.png",
+    "url": "{HTML_URL}/911.html",
+    "author": "TFDSoft",
+    "authorLink": "https://github.com/tfdsoft/famidash",
+    "special": [
+      "emulator",
+      "nes"
+    ]
+  },
+  {
+    "id": 912,
+    "name": "Super Mario All Stars NES",
+    "cover": "{COVER_URL}/912.png",
+    "url": "{HTML_URL}/912.html",
+    "author": "infidelity",
+    "authorLink": "https://www.romhacking.net/hacks/2422/",
+    "special": [
+      "emulator",
+      "nes"
+    ]
+  },
+  {
+    "id": 913,
+    "name": "Super Mario Bros 3mix",
+    "cover": "{COVER_URL}/913.png",
+    "url": "{HTML_URL}/913.html",
+    "author": "Southbird",
+    "authorLink": "https://www.romhacking.net/hacks/2068/",
+    "special": [
+      "emulator",
+      "nes"
+    ]
+  },
+  {
+    "id": 914,
+    "name": "Metroid",
+    "cover": "{COVER_URL}/914.png",
+    "url": "{HTML_URL}/914.html",
+    "author": "Nintendo",
+    "authorLink": "https://www.nintendo.com/en-gb/Games/NES/Metroid--275726.html",
+    "special": [
+      "emulator",
+      "nes"
+    ]
+  },
+  {
+    "id": 915,
+    "name": "Famidash D-Sides",
+    "cover": "{COVER_URL}/915.png",
+    "url": "{HTML_URL}/911.html",
+    "author": "TFDSoft",
+    "authorLink": "https://github.com/tfdsoft/famidash",
+    "special": [
+      "emulator",
+      "nes"
+    ]
+  },
+  {
+    "id": 916,
+    "name": "Sonic 3 Complete",
+    "cover": "{COVER_URL}/916.png",
+    "url": "{HTML_URL}/916.html",
+    "author": "Sega",
+    "authorLink": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3",
+    "special": [
+      "emulator",
+      "Genesis"
+    ]
+  },
+  {
+    "id": 917,
+    "name": "Super Mario World",
+    "cover": "{COVER_URL}/917.png",
+    "url": "{HTML_URL}/917.html",
+    "author": "Nintendo",
+    "authorLink": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Super-Mario-World-752133.html",
+    "special": [
+      "emulator",
+      "snes"
+    ]
+  },
+  {
+    "id": 918,
+    "name": "Iron Snout",
+    "cover": "{COVER_URL}/918.png",
+    "url": "{HTML_URL}/918.html",
+    "author": "SnoutUp",
+    "authorLink": "https://snoutup.com/",
+    "special": [
+      "HTML"
+    ]
+  },
+  {
+    "id": 919,
+    "name": "Mario Kart 64",
+    "cover": "{COVER_URL}/919a.png",
+    "url": "{HTML_URL}/919.html",
+    "author": "Aaghat",
+    "authorLink": "https://www.nintendolife.com/games/n64/mario_kart_64",
+    "special": [
+      "emulator",
+      "n64"
+    ]
+  },
+  {
+    "id": 920,
+    "name": "Castlevania Circle of the Moon",
+    "cover": "{COVER_URL}/920.png",
+    "url": "{HTML_URL}/920.html",
+    "author": "Konami",
+    "authorLink": "https://www.nintendo.com/us/store/products/castlevania-advance-collection-switch/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+  {
+    "id": 921,
+    "name": "Castlevania Aria of Sorrow",
+    "cover": "{COVER_URL}/921.png",
+    "url": "{HTML_URL}/921.html",
+    "author": "Konami",
+    "authorLink": "https://www.nintendo.com/us/store/products/castlevania-advance-collection-switch/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+  {
+    "id": 922,
+    "name": "Castlevania Harmony of Dissonance",
+    "cover": "{COVER_URL}/922.png",
+    "url": "{HTML_URL}/922.html",
+    "author": "Konami",
+    "authorLink": "https://www.nintendo.com/us/store/products/castlevania-advance-collection-switch/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+  {
+    "id": 923,
+    "name": "Castlevania Dawn of Sorrow",
+    "cover": "{COVER_URL}/923.png",
+    "url": "{HTML_URL}/923.html",
+    "author": "Konami",
+    "authorLink": "https://www.gamestop.com/video-games/nds/products/castlevania-dawn-of-sorrow---nintendo-ds/10037570.html",
+    "special": [
+      "emulator",
+      "nds"
+    ]
+  },
+  {
+    "id": 924,
+    "name": "Scribblenauts",
+    "cover": "{COVER_URL}/924.png",
+    "url": "{HTML_URL}/924.html",
+    "author": "5th Cell",
+    "authorLink": "https://www.gamestop.com/video-games/nds/products/super-scribblenauts---nintendo-ds/920483.html",
+    "special": [
+      "emulator",
+      "nds"
+    ]
+  },
+  {
+    "id": 925,
+    "name": "Exit Path",
+    "cover": "{COVER_URL}/925.png",
+    "url": "{HTML_URL}/925.html",
+    "author": "jmtb02",
+    "authorLink": "https://armorgames.com/play/5917/exit-path",
+    "special": [
+      "emulator",
+      "flash"
+    ]
+  },
+  {
+    "id": 926,
+    "name": "Super Mario World 100 Rooms of Enemies",
+    "cover": "{COVER_URL}/926.png",
+    "url": "{HTML_URL}/926.html",
+    "author": "Daizo Dee Von",
+    "authorLink": "https://sneslab.net/wiki/100_Rooms_of_Enemies",
+    "special": [
+      "emulator",
+      "snes"
     ]
   }
 ]
