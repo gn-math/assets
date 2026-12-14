@@ -8479,14 +8479,14 @@
   },
   {
     "id": 919,
-    "name": "Pokemon Emerald Crest",
-    "cover": "{COVER_URL}/919.png",
+    "name": "Mario Kart 64",
+    "cover": "{COVER_URL}/919a.png",
     "url": "{HTML_URL}/919.html",
     "author": "Aaghat",
-    "authorLink": "https://romhackstudios.github.io/",
+    "authorLink": "https://www.nintendolife.com/games/n64/mario_kart_64",
     "special": [
       "emulator",
-      "gba"
+      "n64"
     ]
   },
   {
