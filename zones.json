@@ -8433,8 +8433,8 @@
   {
     "id": 915,
     "name": "Famidash D-Sides",
-    "cover": "{COVER_URL}/915.png",
-    "url": "{HTML_URL}/911.html",
+    "cover": "{COVER_URL}/911.png",
+    "url": "{HTML_URL}/915.html",
     "author": "TFDSoft",
     "authorLink": "https://github.com/tfdsoft/famidash",
     "special": [
